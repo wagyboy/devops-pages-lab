@@ -7,21 +7,21 @@ Live site: https://wagyboy.github.io/devops-pages-lab/
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Committed to main in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/9f756a54666130fa4c3b5b3438511a950d8f928a)
-2. 🚀 Committed to main in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/fac606aafe0a8192b3b7226aed0fd9c33fdb0a0b)
-3. ✨ Created a new branch fix/admin-bucket-killed in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/tree/fix/admin-bucket-killed)
-4. ✅ Closed issue #4 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/issues/4)
-5. 🎉 Merged PR #5 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/5)
-6. 🔀 Opened PR #5 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/5)
-7. 🎉 Merged PR #3 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/3)
-8. 🔀 Opened PR #3 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/3)
-9. ✨ Created a new branch feature/metrics-confidence-intervals in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/tree/feature/metrics-confidence-intervals)
-10. ✨ Created a new branch main in [wagyboy/devops-devsecops-lab](https://github.com/wagyboy/devops-devsecops-lab/tree/main)
-11. 🚀 Committed to main in [wagyboy/devops-devsecops-lab](https://github.com/wagyboy/devops-devsecops-lab/commit/965dfb6ffcedd3881db0140ec9b303c1058f2299)
-12. 🚀 Committed to main in [wagyboy/devops-otel-lab](https://github.com/wagyboy/devops-otel-lab/commit/cec06aff5658d9ec11c677e2e32a900b7ff0065e)
-13. 🚀 Committed to main in [wagyboy/devops-otel-lab](https://github.com/wagyboy/devops-otel-lab/commit/af592c7e08d2c122767f17b86996dc5183824037)
-14. ✨ Created a new branch main in [wagyboy/devops-otel-lab](https://github.com/wagyboy/devops-otel-lab/tree/main)
-15. 🚀 Committed to main in [wagyboy/devops-pages-lab](https://github.com/wagyboy/devops-pages-lab/commit/9e33e6924f8e6c5d75c6252215f781c18c90aa2d)
+1. 🗣 Commented on a review of PR #17 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/17#pullrequestreviewcomment-4719337679)
+2. 🗣 Commented on a review of PR #20 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/20#pullrequestreviewcomment-4719186028)
+3. 🚀 Committed to main in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/fa59dd3a763a441545ff52ff52db1b0abf66c3e7)
+4. ✅ Closed issue #14 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/issues/14)
+5. 🎉 Merged PR #17 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/17)
+6. 🗣 Commented on a review of PR #17 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/17#pullrequestreviewcomment-4719337311)
+7. 🔎 Created PR #17 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/17#pullrequestreview-6088078511)
+8. 🔎 Created PR #17 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/17#pullrequestreview-6088078030)
+9. 🔎 Created PR #20 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/20#pullrequestreview-6087986306)
+10. 🔎 Updated PR #20 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/20#pullrequestreview-6087888883)
+11. 🔎 Created PR #20 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/20#pullrequestreview-6087888883)
+12. 🗣 Commented on a review of PR #20 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/20#pullrequestreviewcomment-4719188399)
+13. 🗣 Commented on a review of PR #20 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/20#pullrequestreviewcomment-4719187258)
+14. 🗣 Commented on a review of PR #20 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/20#pullrequestreviewcomment-4719181308)
+15. 🎉 Merged PR #13 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/13)
 <!--END_SECTION:activity-->
 
 *This section is updated automatically by a scheduled GitHub Actions workflow.*
