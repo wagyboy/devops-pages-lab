@@ -7,21 +7,21 @@ Live site: https://wagyboy.github.io/devops-pages-lab/
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Committed to feature/summary-csv in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/af5aee76a983cad74baa7be20432266b18648c6e)
-2. 🚀 Committed to main in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/bc1e8839babeffc6e55ef69343a00597d775955b)
-3. ✨ Created a new branch fix/debian-security-updates in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/tree/fix/debian-security-updates)
-4. ✨ Created a new branch feature/summary-csv in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/tree/feature/summary-csv)
-5. 🚀 Committed to feature/summary-csv in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/9124962529839a52a7ac338ef7e08c83f947f647)
-6. ✨ Created a new branch chore/pr-template in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/tree/chore/pr-template)
-7. 🚀 Committed to feature/summary-csv in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/57fcc58ddc862c6d26586ce508022f294b50c664)
-8. 🚀 Committed to chore/pr-template in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/452ea1b35c2fe2ff5b53736815847c3a1eaebeeb)
-9. 🚀 Committed to main in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/705c15a5af211f2acb94ba01bf8c8f0999ef8bce)
-10. 🗣 Commented on a review of PR #17 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/17#pullrequestreviewcomment-4719337679)
-11. 🗣 Commented on a review of PR #20 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/20#pullrequestreviewcomment-4719186028)
-12. 🚀 Committed to main in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/fa59dd3a763a441545ff52ff52db1b0abf66c3e7)
-13. ✅ Closed issue #14 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/issues/14)
-14. 🎉 Merged PR #17 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/17)
-15. 🗣 Commented on a review of PR #17 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/17#pullrequestreviewcomment-4719337311)
+1. 🚀 Committed to docs/demo-part2 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/3a9569eda3b0a6b9a4d27e039cf12157178c3fdf)
+2. 🚀 Committed to docs/demo-part2 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/00e57e18114a6b405672a01868706b5b04b06960)
+3. 🚀 Committed to feature/db-backup in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/commit/bb5ecfef4decc02baf2b10edc158278300fd69cb)
+4. 🗣 Commented on a review of PR #23 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/23#pullrequestreviewcomment-4781613715)
+5. 🗣 Commented on a review of PR #23 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/23#pullrequestreviewcomment-4781615558)
+6. 🗣 Commented on a review of PR #23 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/23#pullrequestreviewcomment-4781614306)
+7. 🎉 Merged PR #37 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/37)
+8. 🔀 Opened PR #37 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/37)
+9. 🔄 Reopened issue #33 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/issues/33)
+10. 🗣 Commented on issue #33 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/issues/33#issuecomment-7372613592)
+11. ✅ Closed issue #33 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/issues/33)
+12. 🎉 Merged PR #36 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/36)
+13. 🔀 Opened PR #36 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/36)
+14. ✅ Closed issue #22 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/issues/22)
+15. 🎉 Merged PR #23 in [wagyboy/devops-feature-toggles-lab](https://github.com/wagyboy/devops-feature-toggles-lab/pull/23)
 <!--END_SECTION:activity-->
 
 *This section is updated automatically by a scheduled GitHub Actions workflow.*
